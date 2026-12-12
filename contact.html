@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Become a member or contact Inkwell Business Club.">
+  <title>Join Us | Inkwell Business Club</title>
+
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- navbar -->
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Main navigation">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Inkwell Business Club logo">
+        Inkwell
+      </a>
+
+      <!-- hamburger menu for mobile -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="hamburger" aria-label="Open menu" tabindex="0">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="nav-cta active" aria-current="page">Join Us</a></li>
+      </ul>
+
+      <!-- dark mode button -->
+      <button class="theme-btn" id="themeBtn" aria-label="Switch dark mode">&#127769;</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- page heading -->
+    <section class="page-banner fade-up">
+      <div class="container">
+        <span class="eyebrow">come say hi</span>
+        <h1>Join <span class="highlight">Inkwell</span></h1>
+        <p>Pick a membership, fill in the form, and our team will get back to you within two working days.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-3">
+        <!-- membership plans -->
+        <article class="card plan">
+          <h3>Explorer</h3>
+          <p class="price">Free</p>
+          <ul>
+            <li>Monthly newsletter</li>
+            <li>Free community meetups</li>
+            <li>Online discussion group</li>
+          </ul>
+          <button class="btn btn-outline choose-plan" type="button" data-plan="explorer">Choose plan</button>
+        </article>
+        <article class="card plan popular">
+          <h3>Member <span class="tag">most popular</span></h3>
+          <p class="price">&#8377;999<small>/month</small></p>
+          <ul>
+            <li>Everything in Explorer</li>
+            <li>50% off all workshops</li>
+            <li>Co-working desk 4 days a month</li>
+          </ul>
+          <button class="btn btn-outline choose-plan" type="button" data-plan="member">Choose plan</button>
+        </article>
+        <article class="card plan">
+          <h3>Founder Plus</h3>
+          <p class="price">&#8377;2,499<small>/month</small></p>
+          <ul>
+            <li>Everything in Member</li>
+            <li>Monthly 1-on-1 mentor session</li>
+            <li>Free stall at Makers' Market</li>
+          </ul>
+          <button class="btn btn-outline choose-plan" type="button" data-plan="founder">Choose plan</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <!-- membership form -->
+        <form class="card form" id="joinForm" action="#" method="post" novalidate>
+          <h2>Membership form</h2>
+
+          <div class="form-row">
+            <div>
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+              <small class="error" id="nameError"></small>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <small class="error" id="emailError"></small>
+            </div>
+          </div>
+
+          <div>
+            <label for="plan">Membership</label>
+            <select id="plan" name="plan">
+              <option value="explorer">Explorer (Free)</option>
+              <option value="member" selected>Member (&#8377;999/month)</option>
+              <option value="founder">Founder Plus (&#8377;2,499/month)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="business">Tell us about your business</label>
+            <textarea id="business" name="business" placeholder="What do you do, and what help are you looking for?" maxlength="300"></textarea>
+            <small class="char-count"><span id="charCount">0</span>/300</small>
+            <small class="error" id="businessError"></small>
+          </div>
+
+          <div class="checkbox-row">
+            <input type="checkbox" id="newsletter" name="newsletter" checked>
+            <label for="newsletter">Send me the monthly newsletter</label>
+          </div>
+
+          <button type="submit" class="btn">Send my application</button>
+          <p class="success-msg" id="successMsg"></p>
+        </form>
+
+        <div>
+          <h2>Get in touch</h2>
+          <!-- contact info -->
+          <ul class="contact-list">
+            <li><strong>Email:</strong> hello@inkwellclub.example</li>
+            <li><strong>Hours:</strong> Monday to Saturday, 10 am to 7 pm</li>
+          </ul>
+          <div class="sketch-frame" style="margin-top:30px">
+            <img src="images/networking.jpg" alt="Sketch of members meeting at the Inkwell cafe">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Inkwell Business Club</h3>
+        <p>A friendly community for founders, freelancers and small-business owners who want to learn, connect and grow together.</p>
+      </div>
+
+      <div>
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Join Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Say hello</h3>
+        <ul>
+          <li>hello@inkwellclub.example</li>
+          <li>Mon to Sat, 10 am to 7 pm</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">&copy; <span id="year">2026</span> Inkwell Business Club. Student project with sample content.</p>
+  </footer>
+
+  <!-- back to top button -->
+  <button class="top-btn" id="topBtn" aria-label="Back to top">&#8593;</button>
+
+  <!-- main js file -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

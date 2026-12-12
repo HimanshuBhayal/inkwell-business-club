@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Upcoming workshops, meetups and pitch nights.">
+  <title>Events | Inkwell Business Club</title>
+
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- navbar -->
+  <header class="site-header">
+    <nav class="container nav-bar" aria-label="Main navigation">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Inkwell Business Club logo">
+        Inkwell
+      </a>
+
+      <!-- hamburger menu for mobile -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="hamburger" aria-label="Open menu" tabindex="0">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html" class="active" aria-current="page">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="nav-cta">Join Us</a></li>
+      </ul>
+
+      <!-- dark mode button -->
+      <button class="theme-btn" id="themeBtn" aria-label="Switch dark mode">&#127769;</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- page heading -->
+    <section class="page-banner fade-up">
+      <div class="container">
+        <span class="eyebrow">what's coming up</span>
+        <h1>Upcoming <span class="highlight">events</span></h1>
+        <p>Workshops, meetups and pitch nights for every stage of your business. Members get free or discounted entry.</p>
+
+        <!-- countdown to the next event -->
+        <div class="countdown" id="countdown" data-date="2026-12-19T09:00:00+05:30">
+          <p class="hand">Next event: Coffee &amp; Connect</p>
+          <div class="count-boxes">
+            <div><span id="cdDays">00</span>days</div>
+            <div><span id="cdHours">00</span>hours</div>
+            <div><span id="cdMins">00</span>mins</div>
+            <div><span id="cdSecs">00</span>secs</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-3">
+          <article class="card event-card">
+            <img src="images/networking.jpg" alt="Sketch of people networking over coffee">
+            <div class="event-body">
+              <span class="event-date">Sat, 19 Dec 2026</span>
+              <h3>Coffee &amp; Connect <span class="tag">Free</span></h3>
+              <p class="event-meta">9:00 to 11:00 am &middot; Inkwell Cafe</p>
+              <p>A relaxed morning meetup to swap ideas, cards and contacts with fellow founders.</p>
+              <p class="seats"><span class="seat-count">40</span> seats left</p>
+              <button class="btn reserve-btn" type="button">Reserve a seat</button>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <img src="images/workshop.jpg" alt="Sketch of a business workshop">
+            <div class="event-body">
+              <span class="event-date">Sat, 26 Dec 2026</span>
+              <h3>Pricing That Pays <span class="tag paid">&#8377;499</span></h3>
+              <p class="event-meta">11:00 am to 2:00 pm &middot; Room A</p>
+              <p>Learn how to price products and services so you cover costs and still grow.</p>
+              <p class="seats"><span class="seat-count">25</span> seats left</p>
+              <button class="btn reserve-btn" type="button">Reserve a seat</button>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <img src="images/pitch-night.jpg" alt="Sketch of a founder pitching on stage">
+            <div class="event-body">
+              <span class="event-date">Sat, 2 Jan 2027</span>
+              <h3>Pitch Night <span class="tag">Free</span></h3>
+              <p class="event-meta">6:30 to 9:00 pm &middot; Main Hall</p>
+              <p>Five founders pitch to a panel of investors. Come to watch, learn and cheer.</p>
+              <p class="seats"><span class="seat-count">80</span> seats left</p>
+              <button class="btn reserve-btn" type="button">Reserve a seat</button>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <img src="images/market-popup.jpg" alt="Sketch of a small-business market with stalls">
+            <div class="event-body">
+              <span class="event-date">Sat, 9 Jan 2027</span>
+              <h3>Makers' Market <span class="tag">Free</span></h3>
+              <p class="event-meta">10:00 am to 6:00 pm &middot; Rooftop</p>
+              <p>Our pop-up market where member brands sell directly to the public.</p>
+              <p class="seats"><span class="seat-count">60</span> seats left</p>
+              <button class="btn reserve-btn" type="button">Reserve a seat</button>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <img src="images/hero-meetup.jpg" alt="Sketch of founders planning together">
+            <div class="event-body">
+              <span class="event-date">Sat, 16 Jan 2027</span>
+              <h3>Social Media Bootcamp <span class="tag paid">&#8377;799</span></h3>
+              <p class="event-meta">10:00 am to 4:00 pm &middot; Room B</p>
+              <p>Plan a month of posts, shoot simple product photos and learn what actually sells.</p>
+              <p class="seats"><span class="seat-count">20</span> seats left</p>
+              <button class="btn reserve-btn" type="button">Reserve a seat</button>
+            </div>
+          </article>
+
+          <article class="card event-card">
+            <img src="images/awards.jpg" alt="Sketch of a team celebrating with a trophy">
+            <div class="event-body">
+              <span class="event-date">Sat, 30 Jan 2027</span>
+              <h3>Small Business Awards <span class="tag paid">&#8377;299</span></h3>
+              <p class="event-meta">7:00 to 10:00 pm &middot; Main Hall</p>
+              <p>Our yearly night celebrating the best member businesses, with dinner and music.</p>
+              <p class="seats"><span class="seat-count">100</span> seats left</p>
+              <button class="btn reserve-btn" type="button">Reserve a seat</button>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <!-- join banner -->
+      <div class="container cta-band">
+        <h2>Want to host a session?</h2>
+        <p>If you have a skill to share, we would love to give you the stage.</p>
+        <a href="contact.html" class="btn btn-outline">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Inkwell Business Club</h3>
+        <p>A friendly community for founders, freelancers and small-business owners who want to learn, connect and grow together.</p>
+      </div>
+
+      <div>
+        <h3>Quick links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Join Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Say hello</h3>
+        <ul>
+          <li>hello@inkwellclub.example</li>
+          <li>Mon to Sat, 10 am to 7 pm</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">&copy; <span id="year">2026</span> Inkwell Business Club. Student project with sample content.</p>
+  </footer>
+
+  <!-- back to top button -->
+  <button class="top-btn" id="topBtn" aria-label="Back to top">&#8593;</button>
+
+  <!-- main js file -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
